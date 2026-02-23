@@ -1,122 +1,4 @@
-// import React, { useState, useEffect } from 'react';
 
-// const NoteModal = ({ note, onClose, onSave }) => {
-//   const [formData, setFormData] = useState({
-//     title: '',
-//     content: ''
-//   });
-//   const [error, setError] = useState('');
-
-//   useEffect(() => {
-//     if (note) {
-//       setFormData({
-//         title: note.title,
-//         content: note.content
-//       });
-//     }
-//   }, [note]);
-
-//   const handleChange = (e) => {
-//     setFormData({ ...formData, [e.target.name]: e.target.value });
-//     setError('');
-//   };
-
-//   const handleSubmit = (e) => {
-//     e.preventDefault();
-    
-//     if (!formData.title.trim() || !formData.content.trim()) {
-//       setError('Please fill in all fields');
-//       return;
-//     }
-
-//     onSave(formData);
-//   };
-
-//   return (
-//     <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50">
-//       <div className="bg-white rounded-lg shadow-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
-//         <div className="p-6">
-//           <div className="flex justify-between items-center mb-4">
-//             <h2 className="text-2xl font-bold text-gray-900">
-//               {note ? 'Edit Note' : 'Create New Note'}
-//             </h2>
-//             <button
-//               onClick={onClose}
-//               className="text-gray-400 hover:text-gray-600 transition-colors"
-//             >
-//               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-//                 <path
-//                   strokeLinecap="round"
-//                   strokeLinejoin="round"
-//                   strokeWidth={2}
-//                   d="M6 18L18 6M6 6l12 12"
-//                 />
-//               </svg>
-//             </button>
-//           </div>
-
-//           {error && (
-//             <div className="mb-4 bg-red-50 border border-red-400 text-red-700 px-4 py-3 rounded">
-//               {error}
-//             </div>
-//           )}
-
-//           <form onSubmit={handleSubmit}>
-//             <div className="space-y-4">
-//               <div>
-//                 <label htmlFor="title" className="block text-sm font-medium text-gray-700 mb-1">
-//                   Title
-//                 </label>
-//                 <input
-//                   type="text"
-//                   id="title"
-//                   name="title"
-//                   value={formData.title}
-//                   onChange={handleChange}
-//                   className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-//                   placeholder="Enter note title"
-//                 />
-//               </div>
-
-//               <div>
-//                 <label htmlFor="content" className="block text-sm font-medium text-gray-700 mb-1">
-//                   Content
-//                 </label>
-//                 <textarea
-//                   id="content"
-//                   name="content"
-//                   value={formData.content}
-//                   onChange={handleChange}
-//                   rows="10"
-//                   className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none"
-//                   placeholder="Enter note content"
-//                 />
-//               </div>
-//             </div>
-
-//             <div className="flex justify-end gap-3 mt-6">
-//               <button
-//                 type="button"
-//                 onClick={onClose}
-//                 className="px-6 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-gray-50 transition-colors duration-200"
-//               >
-//                 Cancel
-//               </button>
-//               <button
-//                 type="submit"
-//                 className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200"
-//               >
-//                 {note ? 'Update Note' : 'Create Note'}
-//               </button>
-//             </div>
-//           </form>
-//         </div>
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default NoteModal;
 import React, { useState, useEffect } from 'react';
 
 const NoteModal = ({ note, onClose, onSave }) => {
@@ -162,7 +44,7 @@ const NoteModal = ({ note, onClose, onSave }) => {
   return (
     <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4 z-50 animate-fadeIn">
       <div className="bg-white rounded-3xl shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-hidden animate-slideUp">
-        {/* Header with Gradient */}
+     
         <div className="bg-gradient-to-r from-purple-600 to-pink-600 p-6">
           <div className="flex justify-between items-center">
             <div>
@@ -184,7 +66,7 @@ const NoteModal = ({ note, onClose, onSave }) => {
           </div>
         </div>
 
-        {/* Form Content */}
+      
         <div className="p-8 overflow-y-auto max-h-[calc(90vh-200px)]">
           {error && (
             <div className="mb-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-lg animate-shake">
@@ -198,7 +80,7 @@ const NoteModal = ({ note, onClose, onSave }) => {
           )}
 
           <form onSubmit={handleSubmit} className="space-y-6">
-            {/* Title Input */}
+            
             <div>
               <label htmlFor="title" className="block text-sm font-bold text-gray-700 mb-2 flex items-center gap-2">
                 <svg className="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -217,7 +99,7 @@ const NoteModal = ({ note, onClose, onSave }) => {
               />
             </div>
 
-            {/* Content Textarea */}
+           
             <div>
               <label htmlFor="content" className="block text-sm font-bold text-gray-700 mb-2 flex items-center gap-2">
                 <svg className="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -235,7 +117,7 @@ const NoteModal = ({ note, onClose, onSave }) => {
                 placeholder="Start writing your thoughts..."
               />
               
-              {/* Stats Bar */}
+              
               <div className="flex items-center justify-between mt-2 text-sm">
                 <div className="flex gap-4 text-gray-600">
                   <span className="flex items-center gap-1">
@@ -252,7 +134,7 @@ const NoteModal = ({ note, onClose, onSave }) => {
                   </span>
                 </div>
                 
-                {/* Character progress bar */}
+               
                 <div className="flex items-center gap-2">
                   <div className="w-24 h-2 bg-gray-200 rounded-full overflow-hidden">
                     <div 
@@ -266,7 +148,7 @@ const NoteModal = ({ note, onClose, onSave }) => {
           </form>
         </div>
 
-        {/* Footer Actions */}
+       
         <div className="bg-gray-50 px-8 py-6 flex justify-end gap-4 border-t border-gray-200">
           <button
             type="button"

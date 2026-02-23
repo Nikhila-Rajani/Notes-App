@@ -105,7 +105,7 @@ const Register = () => {
                                 value={name}
                                 onChange={handleChange}
                                 className="mt-1 appearance-none relative block w-full px-3 py-2 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                                placeholder="John Doe"
+                                placeholder="Enter full Name"
                             />
                         </div>
 
@@ -121,7 +121,7 @@ const Register = () => {
                                 value={email}
                                 onChange={handleChange}
                                 className="mt-1 appearance-none relative block w-full px-3 py-2 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                                placeholder="john@example.com"
+                                placeholder="Enter email"
                             />
                         </div>
 
@@ -137,7 +137,7 @@ const Register = () => {
                                 value={password}
                                 onChange={handleChange}
                                 className="mt-1 appearance-none relative block w-full px-3 py-2 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                                placeholder="••••••••"
+                                placeholder="Password"
                             />
                         </div>
 
@@ -153,7 +153,7 @@ const Register = () => {
                                 value={confirmPassword}
                                 onChange={handleChange}
                                 className="mt-1 appearance-none relative block w-full px-3 py-2 border border-gray-300 placeholder-gray-500 text-gray-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                                placeholder="••••••••"
+                                placeholder="ConfirmPassword"
                             />
                         </div>
                     </div>
